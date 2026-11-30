@@ -1,0 +1,30 @@
+{
+  "name": "end-to-end",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript UI automation for Axpert QA",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "playwright test tests/login",
+    "test:login:headed": "playwright test tests/login --headed",
+    "report": "playwright show-report playwright-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AgilelabsQA/End-to-End.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AgilelabsQA/End-to-End/issues"
+  },
+  "homepage": "https://github.com/AgilelabsQA/End-to-End#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.9.3"
+  }
+}
