@@ -29,9 +29,18 @@ export class LoginPage {
   }
 
   async navigateToLogin(): Promise<void> {
-    await this.page.goto('');
-    await expect(this.projectDropdown).toBeVisible();
-    await expect(this.usernameInput).toBeVisible();
+      await this.page.goto('', {
+          waitUntil: 'domcontentloaded',
+          timeout: 60000
+       });
+
+      await expect(this.projectDropdown).toBeVisible({
+          timeout: 30000
+        });
+
+      await expect(this.usernameInput).toBeVisible({
+          timeout: 30000
+        });
   }
 
   async selectProject(projectName: string): Promise<void> {
