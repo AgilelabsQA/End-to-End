@@ -6,6 +6,8 @@
   "scripts": {
     "test:login": "playwright test tests/login",
     "test:login:headed": "playwright test tests/login --headed",
+    "test:tstruct": "playwright test tests/tstruct",
+    "test:tstruct:headed": "playwright test tests/tstruct --headed",
     "report": "playwright show-report playwright-report",
     "typecheck": "tsc --noEmit"
   },

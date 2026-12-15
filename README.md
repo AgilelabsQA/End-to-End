@@ -16,6 +16,8 @@ The `.env` file is ignored by Git. Keep credentials in environment variables or 
 ```powershell
 npm run test:login
 npm run test:login:headed
+npm run test:tstruct
+npm run test:tstruct:headed
 npm run report
 npm run typecheck
 ```
