@@ -7,6 +7,16 @@
         "playwright",
         "run-test-mcp-server"
       ]
+    },
+    "playwright-browser": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless",
+        "--isolated"
+      ]
     }
   },
   "inputs": []
