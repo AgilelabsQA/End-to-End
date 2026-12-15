@@ -6,4 +6,6 @@ export const testData = {
   password: getRequiredEnv('TEST_PASSWORD'),
   invalidUsername: 'qa.invalid.user',
   invalidPassword: 'qa-invalid-password',
+  whitespaceUsername: '   ',
+  unmatchedProjectSearch: 'qa-no-such-project-94821',
 } as const;
